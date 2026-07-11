@@ -1,0 +1,10 @@
+Execution Syntax
+To perform a Dry-Run (Check before you commit):
+This will generate the diffs and verify connectivity/config syntax without making any changes to the network.
+
+python provision.py --check
+
+To perform a real deployment (Commit to production):
+This will push the changes to the devices.
+
+python provision.py
