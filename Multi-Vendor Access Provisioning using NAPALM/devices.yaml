@@ -1,0 +1,6 @@
+targets:
+  - name: "switch-01"
+  - name: "switch-02"
+  - name: "switch-03"
+  - name: "switch-04"
+  - name: "switch-05"

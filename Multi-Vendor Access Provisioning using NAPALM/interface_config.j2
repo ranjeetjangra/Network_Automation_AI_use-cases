@@ -1,0 +1,7 @@
+{% for intf in interfaces %}
+interface {{ intf.name }}
+ description {{ intf.desc }}
+ switchport mode access
+ switchport access vlan {{ intf.vlan }}
+ no shutdown
+{% endfor %}
